@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decare - Dental Clinic</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar__inner">
+        <div class="topbar__left">
+          <div class="topbar__item"><span>info@example.com</span></div>
+          <div class="topbar__item"><span>+94 77 361 4824</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container">
+      <div class="navbar__inner">
+        <a class="brand" href="#home">Decare.</a>
+
+        <nav class="navlinks" aria-label="Primary">
+          <a class="navlink active" href="#home">Home</a>
+          <a class="navlink" href="#about">About Us</a>
+          <a class="navlink" href="#services">Services</a>
+          <a class="navlink" href="#work">Our Work</a>
+          <a class="navlink" href="#contact">Contact</a>
+        </nav>
+
+        <a class="btn btn--sm js-ripple" href="#appointment">BOOK APPOINTMENT</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="hero">
+    <div class="container">
+      <div class="hero__grid">
+        <section class="hero__content">
+          <p class="kicker">WELCOME TO DECARE</p>
+
+          <h1>
+            Pioneering Smiles With<br />
+            Advanced Dental Expertise
+          </h1>
+
+          <p class="hero__desc">
+            Combining cutting-edge dental technology with gentle, personalized
+            care to create healthier smiles that last a lifetime.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--lg js-ripple" href="#appointment">BOOK APPOINTMENT</a>
+          </div>
+        </section>
+
+        <section class="hero__visual" aria-label="Doctor">
+          <svg class="blob" viewBox="0 0 600 600" aria-hidden="true">
+            <path d="M442 80c92 56 129 179 96 286-33 109-136 198-252 178-116-20-245-149-219-266 26-117 183-258 375-198Z"
+                  fill="#083b8e"/>
+            <path d="M432 150c65 41 92 125 70 198-22 74-92 136-171 123-79-13-168-97-150-176 18-79 128-191 251-145Z"
+                  fill="none" stroke="white" stroke-width="18" stroke-linecap="round"/>
+          </svg>
+
+          <img class="doctor floaty" src="assets/img/doctor.png" alt="Doctor" />
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ABOUT US (with scroll reveal) -->
+  <section id="about" class="about reveal-group">
+    <div class="container">
+      <div class="about__grid">
+
+        <div class="about__imageWrap reveal-left">
+          <div class="about__tilt">
+            <img src="assets/img/doctor2.png" alt="Dental treatment" class="about__img">
+          </div>
+
+          <div class="about__badge" aria-label="25 Years of Experience">
+            <span class="about__badgeNum">25</span>
+            <span class="about__badgeText">Years of<br>Experience</span>
+          </div>
+        </div>
+
+        <div class="about__content reveal-right">
+          <p class="about__kicker">ABOUT US</p>
+
+          <h2 class="about__title">
+            We Care For Your<br>
+            Dental Health
+          </h2>
+
+          <p class="about__text">
+            We are a dedicated dental clinic committed to caring for your smile with compassion, skill, and modern
+            technology. For more than 20 years, our highly qualified doctors have been providing safe, gentle, and reliable
+            dental care to patients of all ages, helping families maintain healthy teeth and confident smiles. Our team combines
+            advanced training with a warm, friendly approach, ensuring every visit feels comfortable while delivering the highest
+            standards of clinical excellence.
+          </p>
+
+          <a href="#appointment" class="btn btn--lg js-ripple about__btn">BOOK APPOINTMENT</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-title">
+        <p class="section-kicker">OUR SERVICES</p>
+        <h2 class="section-heading">What We Provide</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="services-col services-col--left">
+          <article class="service-pill">
+            <div class="service-text">
+              <h3>Root Canal</h3>
+              <p>Gentle treatment to remove infection and save your natural tooth.</p>
+            </div>
+            <div class="service-icon">
+              <img src="assets/img/root-canal.png" alt="">
+            </div>
+          </article>
+
+          <article class="service-pill">
+            <div class="service-text">
+              <h3>Teeth Alignment</h3>
+              <p>Professional teeth straightening to improve your bite and smile.</p>
+            </div>
+            <div class="service-icon">
+              <img src="assets/img/alignment-teeth.png" alt="">
+            </div>
+          </article>
+
+          <article class="service-pill">
+            <div class="service-text">
+              <h3>Cosmetic Teeth</h3>
+              <p>Whitening and reshaping for a more confident smile.</p>
+            </div>
+            <div class="service-icon">
+              <img src="assets/img/cosmetic-dentistry.png" alt="">
+            </div>
+          </article>
+        </div>
+
+        <div class="services-center">
+          <img class="services-image" src="assets/img/services-center.png" alt="">
+        </div>
+
+        <div class="services-col services-col--right">
+          <article class="service-pill service-pill--right">
+            <div class="service-icon">
+              <img src="assets/img/oral-hygiene.png" alt="">
+            </div>
+            <div class="service-text">
+              <h3>Oral Hygiene</h3>
+              <p>Personalized cleanings and advice for healthy gums.</p>
+            </div>
+          </article>
+
+          <article class="service-pill service-pill--right">
+            <div class="service-icon">
+              <img src="assets/img/live-advisory.png" alt="">
+            </div>
+            <div class="service-text">
+              <h3>Line Advisory</h3>
+              <p>Expert consultations to plan the right treatment.</p>
+            </div>
+          </article>
+
+          <article class="service-pill service-pill--right">
+            <div class="service-icon">
+              <img src="assets/img/cavity-inspection.png" alt="">
+            </div>
+            <div class="service-text">
+              <h3>Cavity Inspection</h3>
+              <p>Early detection to protect teeth before problems grow.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR WORK (3D CAROUSEL) -->
+  <section id="work" class="work reveal-group">
+    <div class="container">
+
+      <div class="section-title">
+        <p class="section-kicker">Our Work</p>
+        <h2 class="section-heading work__heading">Transforming Our Patients’ Smiles</h2>
+      </div>
+
+      <div class="work__stage reveal-left" id="workStage">
+        <div class="work__carousel" id="workCarousel" aria-label="3D carousel">
+          <figure class="work__card">
+            <img src="assets/img/work-1.png" alt="Before and After case 1">
+          </figure>
+
+          <figure class="work__card">
+            <img src="assets/img/work-2.png" alt="Before and After case 2">
+          </figure>
+
+          <figure class="work__card">
+            <img src="assets/img/work-3.png" alt="Before and After case 3">
+          </figure>
+
+          <figure class="work__card">
+            <img src="assets/img/work-4.png" alt="Before and After case 4">
+          </figure>
+        </div>
+      </div>
+
+      <div class="work__dots reveal-right" id="workDots" aria-label="Carousel navigation"></div>
+
+      <p class="work__hint">Drag / Swipe to rotate • Auto-rotates</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq reveal-group">
+    <div class="faq__container">
+      <div class="faq__content">
+        <p class="faq__kicker">FAQ</p>
+        <h2 class="faq__title">Frequently Asked Question</h2>
+
+        <div class="accordion">
+          <div class="accordion__item">
+            <button class="accordion__header" type="button">
+              <span>Vivamus rhoncus ante a ipsum imperdiet?</span>
+              <div class="accordion__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg>
+              </div>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__header" type="button">
+              <span>Integer id dolor at nisi laoreet iaculis vitae?</span>
+              <div class="accordion__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg>
+              </div>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__text">
+                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__header" type="button">
+              <span>Integer id dolor at nisi laoreet iaculis vitae?</span>
+              <div class="accordion__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg>
+              </div>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__text">
+                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq__image">
+        <img src="assets/img/doctor3.png" alt="Dental consultation">
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="team reveal-group">
+    <div class="container">
+      <div class="section-title">
+        <p class="section-kicker">Our Work</p>
+        <h2 class="section-heading">Best Expert Dentist</h2>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card js-tilt-card">
+          <div class="team-card__inner">
+            <div class="team-image">
+              <img src="assets/img/team-1.jpg" alt="Howard Holmes">
+            </div>
+            <div class="team-info">
+              <h3>Howard Holmes</h3>
+              <p>Dentist</p>
+              <div class="team-socials">
+                <a href="#" class="social-icon">f</a>
+                <a href="#" class="social-icon">t</a>
+                <a href="#" class="social-icon">i</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card js-tilt-card">
+          <div class="team-card__inner">
+            <div class="team-image">
+              <img src="assets/img/team-2.jpg" alt="Ella Thompson">
+            </div>
+            <div class="team-info">
+              <h3>Ella Thompson</h3>
+              <p>Dentist</p>
+              <div class="team-socials">
+                <a href="#" class="social-icon">f</a>
+                <a href="#" class="social-icon">t</a>
+                <a href="#" class="social-icon">i</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card js-tilt-card">
+          <div class="team-card__inner">
+            <div class="team-image">
+              <img src="assets/img/team-3.jpg" alt="Vincent Cooper">
+            </div>
+            <div class="team-info">
+              <h3>Vincent Cooper</h3>
+              <p>Dentist</p>
+              <div class="team-socials">
+                <a href="#" class="social-icon">f</a>
+                <a href="#" class="social-icon">t</a>
+                <a href="#" class="social-icon">i</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="cta-container">
+      <div class="cta-image">
+        <img src="assets/img/doctor4.png" alt="Doctor">
+      </div>
+      <div class="cta-content">
+        <p class="cta-kicker">Book Dental Appointment</p>
+        <h2>We Are open And Welcoming Patients</h2>
+        <a href="#appointment" class="btn btn--lg btn-glass js-ripple">BOOK APPOINTMENT</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATIONS (CONTACT) -->
+  <section id="contact" class="locations">
+    <div class="container">
+      <div class="loc-title">
+        <p class="loc-kicker">Our Locations</p>
+        <h2 class="loc-heading">Shaping Healthier Smiles, Right Here</h2>
+      </div>
+
+      <div class="loc-grid">
+        <!-- Location 1 -->
+        <article class="loc-card">
+          <div class="loc-map">
+            <iframe
+              title="Clinic Location 1"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Kelaniya%20Sri%20Lanka&output=embed">
+            </iframe>
+          </div>
+
+          <div class="loc-info">
+            <div class="loc-row">
+              <span class="loc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s7-5.2 7-12a7 7 0 1 0-14 0c0 6.8 7 12 7 12Z"/>
+                  <path d="M12 10.5a2.2 2.2 0 1 0 0-4.4 2.2 2.2 0 0 0 0 4.4Z"/>
+                </svg>
+              </span>
+              <div class="loc-text">
+                <div class="loc-label">Address 1</div>
+                <div class="loc-value">Kelaniya, Sri Lanka (replace with exact address)</div>
+              </div>
+            </div>
+
+            <div class="loc-row">
+              <span class="loc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22a10 10 0 1 0-10-10 10 10 0 0 0 10 10Z"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+              </span>
+              <div class="loc-text">
+                <div class="loc-label">Monday - Saturday</div>
+                <div class="loc-value">9:00am - 10:00pm</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Location 2 -->
+        <article class="loc-card">
+          <div class="loc-map">
+            <iframe
+              title="Clinic Location 2"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Peradeniya%20Sri%20Lanka&output=embed">
+            </iframe>
+          </div>
+
+          <div class="loc-info">
+            <div class="loc-row">
+              <span class="loc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s7-5.2 7-12a7 7 0 1 0-14 0c0 6.8 7 12 7 12Z"/>
+                  <path d="M12 10.5a2.2 2.2 0 1 0 0-4.4 2.2 2.2 0 0 0 0 4.4Z"/>
+                </svg>
+              </span>
+              <div class="loc-text">
+                <div class="loc-label">Address 2</div>
+                <div class="loc-value">Peradeniya, Sri Lanka (replace with exact address)</div>
+              </div>
+            </div>
+
+            <div class="loc-row">
+              <span class="loc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22a10 10 0 1 0-10-10 10 10 0 0 0 10 10Z"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+              </span>
+              <div class="loc-text">
+                <div class="loc-label">Monday - Saturday</div>
+                <div class="loc-value">9:00am - 10:00pm</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="tooth" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10c-7 0-12 6-12 14 0 8 3 12 6 17 3 5 2 13 6 13 5 0 5-12 10-12s5 12 10 12c4 0 3-8 6-13 3-5 6-9 6-17 0-8-5-14-12-14-6 0-7 3-10 3s-4-3-10-3Z"/>
+            </svg>
+          </span>
+          <span class="footer__name">Decare.</span>
+        </div>
+
+        <div class="footer__contact">
+          <div class="footer__title">Contact Us</div>
+          <div class="footer__phone">
+            <span class="phone-ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1A19.5 19.5 0 0 1 3.2 10.8 19.8 19.8 0 0 1 .1 2.2 2 2 0 0 1 2.1 0h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L6 8a16 16 0 0 0 10 10l1.6-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6A2 2 0 0 1 22 16.9Z"/>
+              </svg>
+            </span>
+            <span>+94 77 361 4824</span>
+          </div>
+        </div>
+
+        <div class="footer__copy">
+          Copyright © 2022 decare. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- APPOINTMENT MODAL -->
+  <div class="modal" id="appointmentModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close="modal"></div>
+
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" aria-label="Close" data-close="modal">✕</button>
+
+      <div class="modal__header">
+        <p class="modal__kicker">Book Appointment</p>
+        <h3 class="modal__title" id="modalTitle">Let’s schedule your visit</h3>
+        <p class="modal__sub">Fill the details below and we’ll confirm your appointment.</p>
+      </div>
+
+      <form class="modal__form" id="appointmentForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="pname">Full Name</label>
+            <input id="pname" name="name" type="text" placeholder="John Doe" required />
+          </div>
+
+          <div class="field">
+            <label for="phone">Telephone</label>
+            <input id="phone" name="phone" type="tel" placeholder="+94 77 123 4567" required />
+          </div>
+
+          <div class="field field--full">
+            <label for="address">Address</label>
+            <input id="address" name="address" type="text" placeholder="Street, City, District" required />
+          </div>
+
+          <div class="field">
+            <label for="dob">Birthday</label>
+            <input id="dob" name="birthday" type="date" required />
+          </div>
+
+          <div class="field">
+            <label for="sex">Sex</label>
+            <select id="sex" name="sex" required>
+              <option value="" selected disabled>Select</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>Other</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="date">Appointment Date</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+
+          <div class="field">
+            <label for="time">Appointment Time</label>
+            <input id="time" name="time" type="time" required />
+          </div>
+
+          <div class="field field--full">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required />
+          </div>
+        </div>
+
+        <div class="modal__actions">
+          <button type="button" class="btn btn--lg btn-outline" data-close="modal">Cancel</button>
+
+          <button type="submit" class="btn btn--lg btn-submit" id="submitBtn">
+            <span class="btn-text">Submit</span>
+            <span class="btn-spinner" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <div class="modal__success" id="successBox" aria-live="polite">
+          ✅ Appointment request sent! We’ll contact you soon.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
